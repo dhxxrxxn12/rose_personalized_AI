@@ -1,0 +1,20 @@
+[Unit]
+Description=Rose background job worker
+Requires=rose.service
+After=rose.service
+
+[Service]
+Type=simple
+User=rose
+Group=rose
+WorkingDirectory=/opt/rose
+EnvironmentFile=/etc/rose/rose.env
+Environment=ROSE_HEADLESS=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/rose/venv/bin/python -u /opt/rose/worker.py
+Restart=always
+RestartSec=5
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,76 @@
+__pycache__/
+.DS_Store
+venv/
+**/venv/
+.env
+credentials.json
+token.json
+briefing_token.json
+history.json
+memory.json
+memory_settings.json
+jobs.db*
+reminders.json
+alert_delivery_state.json
+proactive_state.json
+research_saved.json*
+study_data.json
+telegram_offset.txt
+quota.json
+rose.log*
+worker.log
+ollama.log*
+briefing_state.json
+designs.json
+tasks.json
+routines.json
+models/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*_token.json
+*.pem
+*.key
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Personal data and runtime state
+memory.json
+memory_settings.json
+history.json
+alert_delivery_state.json
+briefing_state.json
+briefing_token.json
+quota.json
+reminders.json
+routines.json
+websites.json
+ads.json
+designs.json
+research_saved.json
+*.db
+*.log
+*.log.old
+
+# Local system files
+.DS_Store
+
+# Development backups
+*.bak
+*.new
+*_orig.py
+*_fixed.py
+
+# Local media and logs
+*.mp4
+*.mov
+*.log
+*.log.old
